@@ -32,7 +32,7 @@
 		"watch": "tsc -w"
 	},
 	"devDependencies": {
-		"esbuild": "^0.17.13",
+		"esbuild": "^0.25.0",
 		"marked": "^4.3.0",
 		"prettier": "2.2.1",
 		"typescript": "^4.0.5"
